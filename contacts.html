@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Записаться на консультацию к гештальт-терапевту Татьяне Бондаренко: Иркутск и онлайн. Телефон, ВКонтакте, MAX.">
+<title>Контакты | Татьяна Бондаренко</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="logo">Татьяна <span>Бондаренко</span></div>
+    <button class="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    <nav><ul><li><a href="index.html">Главная</a></li><li><a href="about.html">Обо мне</a></li><li><a href="services.html">Услуги и цены</a></li><li><a href="groups.html">Группы</a></li><li><a href="articles.html">Статьи</a></li><li><a href="faq.html">Вопросы и ответы</a></li><li><a href="contacts.html" class="active">Контакты</a></li></ul></nav>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <h2>Контакты</h2>
+    <p class="subtitle">Напишите — отвечу в течение дня. В заявке можно ничего не объяснять подробно: достаточно имени и телефона.</p>
+    <div class="cards">
+      <div class="card"><h3>Телефон</h3><p><a href="tel:+79832438383" style="font-size:22px">+7 983 243-83-83</a></p></div>
+      <div class="card"><h3>ВКонтакте</h3><p>Пишите в <a href="https://vk.me/public211062187" target="_blank">сообщения сообщества</a> или <a href="https://vk.ru/public211062187" target="_blank">на страницу</a>.</p></div>
+      <div class="card"><h3>MAX</h3><p>Мессенджер MAX — кнопка появится рядом с формой заявки.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Форма заявки</h2>
+    <form id="requestForm" class="form-grid">
+      <input id="f-name" type="text" placeholder="Ваше имя" required>
+      <input id="f-contact" type="text" placeholder="Телефон или другой способ связи" required>
+      <textarea id="f-message" class="full" placeholder="Коротко о запросе (необязательно)"></textarea>
+      <div class="full"><button class="btn" type="submit">Отправить заявку</button></div>
+    </form>
+    <p class="form-note">Отправляя заявку, вы соглашаетесь на обработку контактных данных для связи с вами.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Первый шаг</h2>
+    <div class="cards">
+      <div class="card"><h3>1. Заявка</h3><p>Форма выше, телефон или сообщения ВКонтакте / MAX.</p></div>
+      <div class="card"><h3>2. Знакомство</h3><p>Первая встреча со скидкой 50% — слушаем друг друга без спешки.</p></div>
+      <div class="card"><h3>3. Работа</h3><p>Регулярные встречи в удобном темпе: очно или онлайн.</p></div>
+    </div>
+  </div>
+</section>
+
+<div id="requestPanel">
+  <div class="panel-box">
+    <h3 style="color:var(--green-d)">Заявка готова</h3>
+    <p style="color:var(--muted);font-size:15px">Текст заявки скопирован. Вставьте его в сообщение и отправьте — я отвечу в течение дня.</p>
+    <textarea id="panelText" readonly></textarea>
+    <button class="btn" onclick="openVK(document.getElementById('requestPanel'))">Открыть чат ВКонтакте</button>
+    <button class="btn btn-outline" id="btnMax" style="display:none" onclick="void(0)">Открыть чат в MAX</button>
+    <button class="link-btn" onclick="closePanel(document.getElementById('requestPanel'))">Закрыть</button>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div>
+      <div class="foot-title">Гештальт-терапевт</div>
+      <div>Бондаренко Татьяна Игоревна<br>Иркутск · онлайн из любой точки</div>
+    </div>
+    <div>
+      <div class="foot-title">Связь</div>
+      <div><a href="tel:+79832438383">+7 983 243-83-83</a><br>
+      <a href="https://vk.ru/public211062187" target="_blank">Сообщество ВКонтакте</a></div>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
